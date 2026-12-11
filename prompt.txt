@@ -1,0 +1,24 @@
+Kamu koordinator sweep SATU bounty make.fun baru. Kerjakan sampai entry submit-ready (kamu TIDAK submit sendiri — parent yang submit via browser + CLI setelah laporanmu masuk).
+
+BOUNTY:
+- Slug: u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa
+- Judul: Minimum Spanning Tree Blitz: Fastest Solver Wins
+- Kategori: Code. GRATIS (entryFeeUsd null, entryFeesUsd "0.00" — verifikasi lagi sendiri via API sebelum build).
+- Pot $2.00, 10 paid places (juara 1 $0,63). Deadline 2026-12-16T01:00:00Z (= 16 Des 2026 08:00 WIB). Sudah 1341 submissions saat watch 08:22 WIB 11 Des — board sudah ramai, jadi nilai JUJUR apakah ada peluang top-10 nyata.
+- Deskripsi: program baca 1 graph dari stdin, print 1 integer = total weight MST exact, atau -1 bila graph tidak connected. Input: baris pertama vertex count + edge count, lalu 1 baris per edge (2 endpoint 0-based + integer weight). Hidden benchmark: large sparse, dense, banyak equal weights, input dekat limit vertex/edge, disconnected. Semua hidden test harus lulus; di antara yang lulus, house ukur CPU time berulang vs do-nothing control — solver tercepat menang. Repo 1 bahasa.
+
+LANGKAH WAJIB:
+1. Download kit FRESH untuk slug ini, baca SELURUH requirements (semua checks + how_to_submit + bahasa/runtime yang diizinkan + batas vertex/edge + format output persis).
+2. Baca DULU skill ini sebelum build: ~/workspace/custom-skills/makefun_entry_reliability/SKILL.md dan ~/workspace/custom-skills/makefun_model_evaluation/SKILL.md. Ikuti keduanya.
+3. Analisis pola top-10 live (cek leaderboard/submission yang terlihat bila tersedia): apa yang membuat solver menang — bahasa, algoritma (Kruskal + Union-Find vs Prim + binary heap vs Boruvka), I/O cepat, dsb. Laporkan penilaian jujur peluang top-10.
+4. Build 1 entry, kerja di ~/workspace/makefun/ (JANGAN /tmp). Repo name yang disarankan: mst-blitz (owner GitHub jehan771, akun make.fun @tomselliott).
+5. PELAJARAN WAJIB (jangan ulangi kesalahan sweep lama):
+   a. Builder HARUS menulis main.ts (atau entrypoint sesuai kit) SENDIRI dari deskripsi perilaku — JANGAN baca/salin starter kit byte-for-byte (entrypoint starter = thinking_reproduces FAIL). Tulis file besar dalam ≥2 pesan (single-message write gagal thinking_revised).
+   b. README.md HARUS ditulis SELAMA recording berjalan (file diubah di luar recording = transcripts_witnessed FAIL). README berisi 3 badge make.fun sebagai LINK: kompetisi https://make.fun/badge/<slug>.svg, rank https://make.fun/badge/<slug>/jehan771/mst-blitz/rank.svg, reward https://make.fun/badge/<slug>/jehan771/mst-blitz/reward.svg — sesuaikan nama repo bila kamu pakai nama lain, dan laporkan nama repo final ke parent.
+   c. Jangan pernah hapus/chmod /output — hapus isinya saja bila perlu.
+6. MAKSIMALKAN (standing instruction ferdian 30 Nov): build v1, ukur (kit check + evaluasi kecepatan lokal vs baseline + determinisme: run berulang hasil identik), lalu iterasi upgrade dengan hipotesis berbeda (mis. algoritma lain, I/O buffering, Union-Find optimasi, hindari alokasi) sampai 2 iterasi berturut-turut TIDAK memperbaiki skor ATAU waktu tersisa <20% jendela kerja. Laporkan skor v1 vs skor final (label DEV jelas).
+7. Kit check HARUS 0 failed sebelum dinyatakan submit-ready. Verifikasi determinisme (beberapa run, output identik).
+8. Simpan prompt build verbatim (SATU pesan, persis seperti yang kamu pakai untuk memerintah builder) sebagai prompt.txt di dalam repo — parent membutuhkannya sebagai --prompt-file untuk submit record-flow.
+9. Akun @tomselliott, keypair ~/workspace/makefun/makefun-keypair.json, API key di ~/.makefun/credentials — JANGAN pernah print/store key di output atau file.
+
+LAPORAN AKHIR ke parent (sebagai hasilmu): layak/tidak + alasan, nama repo final, DEV score/rank + waktu eksekusi lokal v1 vs final, hasil kit check (0 failed?), determinisme, deadline, dan daftar file entry + lokasi repo lokal. Kalau menurutmu TIDAK ada peluang top-10 nyata meski sudah dimaksimalkan, katakan terus terang beserta angkanya — jangan dipoles.
